@@ -1,0 +1,21 @@
+import random
+
+words = ['apple', 'banana', 'cherry', 'orange', 'grape', 'watermelon', 'pineapple']
+random_word = random.choice(words)
+print("Random word: ", random_word)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random_numbers = random.sample(numbers, 5)
+print("Random numbers: ", random_numbers)
+
+matrix = [[random.randint(1, 100) for _ in range(5)] for _ in range(3)]
+print("Random matrix:")
+for row in matrix:
+    print(row) 
+
+colors = {'red', 'blue', 'green', 'yellow', 'purple'}
+random_color = random.choice(list(colors))
+print("Random color: ", random_color)
+
+random_float = random.uniform(1.0, 10.0)
+print("Random float: ", random_float)
